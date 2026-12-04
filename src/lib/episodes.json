@@ -13,6 +13,8 @@
       "episodeNumber": 17,
       "youtubeUrl": "https://www.youtube.com/watch?v=LcR-tCyYD9Y",
       "spotifyUrl": "https://open.spotify.com/episode/53qUlxL1iT9Oh5M6LJKPPk?si=jiMkfAiNT62bApAkc9h-FA",
+      "appleUrl": "https://podcasts.apple.com/fr/podcast/zenikast-biztrot-caf%C3%A9-14-in-rust-we-trust-gloire-au/id1750454113?i=1000805668296",
+      "deezerUrl": "https://link.deezer.com/s/358NwMWc1ZXPTPxEqMrpv",
       "hostsList": [
         {
           "name": "Julien Haumont",
