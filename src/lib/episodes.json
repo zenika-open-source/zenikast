@@ -1,6 +1,34 @@
 {
   "saison4": [
     {
+      "id": 17,
+      "title": "Zenikast - Rust Café #14 - In Rust we trust ! Gloire au 🦀 !",
+      "description": "Les hommes crabes ont pris le pouvoir. Ils nous ont asservi par les llm pour utiliser leur langage : Rust 🦀\nNous avons donc décidé de renommer le podcast en conséquences.\nEt quoi de mieux que la migration de LiteLLM vers Rust pour illustrer ce changement.\nComme nous ne sommes pas fermés, nous parlons aussi de cybersécu avec les dernières failles à la mode ainsi que des cyberattaques à la une. Avec, comme d'hab, de l'IA (ba oui, c'est la mode !). Même si on va pas se le cacher, ça fatigue ^^",
+      "longDescription": "Les hommes crabes ont pris le pouvoir. Ils nous ont asservi par les llm pour utiliser leur langage : Rust 🦀<br />Nous avons donc décidé de renommer le podcast en conséquences.<br />Et quoi de mieux que la migration de LiteLLM vers Rust pour illustrer ce changement.<br />Comme nous ne sommes pas fermés, nous parlons aussi de cybersécu avec les dernières failles à la mode ainsi que des cyberattaques à la une. Avec, comme d'hab, de l'IA (ba oui, c'est la mode !). Même si on va pas se le cacher, ça fatigue ^^<br /><br />Podcast enregistré le 30/11/2026<br /><br />La transcription est disponible sur ce lien <br />https://links.zenika.com/link/zenikast/biztrot-cafe/14<br />Les liens échangés pendant le live sont disponibles dans le document de transcription.",
+      "duration": "1h03",
+      "date": "30/11/2026",
+      "status": "Disponible",
+      "image": "/img/episodes/S4/BiztrotCafe-14.png",
+      "season": 4,
+      "episodeNumber": 17,
+      "youtubeUrl": "https://www.youtube.com/watch?v=LcR-tCyYD9Y",
+      "spotifyUrl": "https://open.spotify.com/episode/53qUlxL1iT9Oh5M6LJKPPk?si=jiMkfAiNT62bApAkc9h-FA",
+      "hostsList": [
+        {
+          "name": "Julien Haumont",
+          "role": "Consultant DevOps - Zenika Nantes"
+        },
+        {
+          "name": "Marian Gappa",
+          "role": "Consultant DevOps - Zenika Lille"
+        },
+        {
+          "name": "Jean-Philippe Baconnais",
+          "role": "Consultant & Directeur Technique - Zenika Nantes"
+        }
+      ]
+    },
+    {
       "id": 16,
       "title": "Zenikast - Biztrot Café #13 - Jensen est tombé un panier de crabe 🦀!! 😱",
       "description": "Quel est le rapport entre un crabe 🦀, Jensen Huang et Litellm ? Aucun !! (outre la chute de Jensen dans le panier des crabes) Sauf qu'on en parle dans cet épidsode et qu'on essaie de répondre à des questions vitales :\nLes histoires coquines de Jensen vont-elles déclencher l'éclatement de la bulle IA ?\nRust sera-t-il le highlander des langages de programmation ?\nLitellm, ça fait quoi en condition réelle quand on le POC ?\nTant de questions dont la réponse changera complètement votre vie.... ou pas ! Allez, prenez du popcorn, une grande bouffé d'air et rejoignez nous pour cette épisode. Spoiler alert : Marian a beaucoup changé, ne prenez pas peur !! 🤣",
