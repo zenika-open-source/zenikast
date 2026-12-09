@@ -1,5 +1,5 @@
-import { describe, it, expect } from "vitest";
-import { cn } from "./utils";
+import { describe, it, expect, vi, afterEach } from "vitest";
+import { cn, getAssetUrl } from "./utils";
 
 describe("cn function", () => {
   it("should merge classes correctly", () => {
@@ -27,6 +27,30 @@ describe("cn function", () => {
   it("should work with object notation", () => {
     expect(cn("base", { conditional: true, "not-included": false })).toBe(
       "base conditional",
+    );
+  });
+});
+
+describe("getAssetUrl function", () => {
+  afterEach(() => {
+    vi.unstubAllEnvs();
+  });
+
+  it("should return empty string as-is", () => {
+    expect(getAssetUrl("")).toBe("");
+  });
+
+  it("should return path without double slashes for root base", () => {
+    vi.stubEnv("BASE_URL", "/");
+    expect(getAssetUrl("/img/episodes/S1E0.png")).toBe(
+      "/img/episodes/S1E0.png",
+    );
+  });
+
+  it("should prepend non-root base path without double slashes", () => {
+    vi.stubEnv("BASE_URL", "/zenikast/");
+    expect(getAssetUrl("/img/episodes/S1E0.png")).toBe(
+      "/zenikast/img/episodes/S1E0.png",
     );
   });
 });
