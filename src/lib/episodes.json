@@ -1,6 +1,35 @@
 {
   "saison4": [
     {
+      "id": 18,
+      "title": "Zenikast - Biztrot Café #15 - C'est la fin pour nous... de l'année !",
+      "description": "La tentative de changement de la ligne éditorial n'a pas plus. Rust café, c'est pas passé... on est revenu à Biztrot café ! Une fois ce problème résolu, on a parlé de l'actu... Rust, Gemini et Sécurité ! Allez, c'est parti pour le dernier de l'année (et nous avons besoin de vacances !), avant de se retrouver l'année prochaine avec de nouveaux épisodes, de nouveaux invités pour nous accompagner.",
+      "longDescription": "La tentative de changement de la ligne éditorial n'a pas plus. Rust café, c'est pas passé... on est revenu à Biztrot café ! Une fois ce problème résolu, on a parlé de l'actu... Rust, Gemini et Sécurité ! Allez, c'est parti pour le dernier de l'année (et nous avons besoin de vacances !), avant de se retrouver l'année prochaine avec de nouveaux épisodes, de nouveaux invités pour nous accompagner.<br /><br />Podcast enregistré le 14/12/2026<br /><br />La transcription est disponible sur ce lien <br />https://links.zenika.com/link/zenikast/biztrot-cafe/15<br />Les liens échangés pendant le live sont disponibles dans le document de transcription.",
+      "duration": "48'16",
+      "date": "14/12/2026",
+      "status": "Disponible",
+      "image": "/img/episodes/S4/BiztrotCafe-15.png",
+      "season": 4,
+      "episodeNumber": 18,
+      "youtubeUrl": "https://youtu.be/Of00Foi0yB4",
+      "spotifyUrl": "https://open.spotify.com/episode/0J3PqRMMItGB8PdPpA1Kdn?si=YZFN5FmXTJ-WpsEqknDNXw",
+      "deezerUrl": "https://link.deezer.com/s/35gf5kc3UQSnNR5OPOIzz",
+      "hostsList": [
+        {
+          "name": "Julien Haumont",
+          "role": "Consultant DevOps - Zenika Nantes"
+        },
+        {
+          "name": "Marian Gappa",
+          "role": "Consultant DevOps - Zenika Lille"
+        },
+        {
+          "name": "Jean-Philippe Baconnais",
+          "role": "Consultant & Directeur Technique - Zenika Nantes"
+        }
+      ]
+    },
+    {
       "id": 17,
       "title": "Zenikast - Rust Café #14 - In Rust we trust ! Gloire au 🦀 !",
       "description": "Les hommes crabes ont pris le pouvoir. Ils nous ont asservi par les llm pour utiliser leur langage : Rust 🦀\nNous avons donc décidé de renommer le podcast en conséquences.\nEt quoi de mieux que la migration de LiteLLM vers Rust pour illustrer ce changement.\nComme nous ne sommes pas fermés, nous parlons aussi de cybersécu avec les dernières failles à la mode ainsi que des cyberattaques à la une. Avec, comme d'hab, de l'IA (ba oui, c'est la mode !). Même si on va pas se le cacher, ça fatigue ^^",
